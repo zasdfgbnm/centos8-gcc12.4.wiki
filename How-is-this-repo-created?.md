@@ -37,3 +37,10 @@ gcc-toolset-12-12.0-6.el8.src.rpm	    gcc-toolset-12-binutils-2.38-17.el8.src.rp
 gcc-toolset-12-annobin-11.08-1.el8.src.rpm  gcc-toolset-12-dwz-0.14-2.el8.src.rpm	 gcc-toolset-12-gdb-11.2-3.el8.src.rpm
 ```
 Note that the number of files we get is smaller then the number of packages we ask `yumdownloader` to download, this is because some packages share the same source rpm.
+
+Use this command to unpack them all:
+```
+rpm -ivh *.rpm
+```
+
+After skimming through all files in `rpmbuild/SPECS/`, I decided to focus on only `gcc-toolset-12-gcc`.
