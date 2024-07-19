@@ -30,3 +30,10 @@ yumdownloader --source gcc-toolset-12-gdb
 yumdownloader --source gcc-toolset-12-dwz
 yumdownloader --source gcc-toolset-12-annobin-plugin-gcc
 ```
+
+Together with the metapackage, we see the following files:
+```
+gcc-toolset-12-12.0-6.el8.src.rpm	    gcc-toolset-12-binutils-2.38-17.el8.src.rpm  gcc-toolset-12-gcc-12.2.1-7.6.el8_10.src.rpm
+gcc-toolset-12-annobin-11.08-1.el8.src.rpm  gcc-toolset-12-dwz-0.14-2.el8.src.rpm	 gcc-toolset-12-gdb-11.2-3.el8.src.rpm
+```
+Note that the number of files we get is smaller then the number of packages we ask `yumdownloader` to download, this is because some packages share the same source rpm.
